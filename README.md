@@ -52,8 +52,3 @@ To test the Manager functionalities, you can use the following seeded credential
 2.  Import the Database script (included in the `Dictionary` folder) to your MS SQL Server.
 3.  Update the connection string in `ConnectionSql.cs` (located in the `Data` folder) to match your local server instance.
 4.  Build and run the solution via Visual Studio 2019+.
-
----
-**Developed by:** [Your Name/Team Members Names]
-**Supervised by:** Dr. Mohammad Muaz Al-Khabaz
-**University:** SVU - IPG201
