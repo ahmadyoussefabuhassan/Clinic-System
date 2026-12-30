@@ -1,43 +1,22 @@
-# Patient-ClientPro — Clinic Management System
+# Clinic System — Source Archive
 
-A Windows desktop application for managing clinic administration and appointment workflows. It is built with C# Windows Forms, .NET Framework, and Microsoft SQL Server.
+This repository currently contains a single archive, `Patient-ClientPro.rar`, and this README. The application source files are not individually visible in the repository tree, so the technical details and exact run instructions cannot be verified from the current repository contents alone.
 
-## Features
-### Manager Module
-- Administrative sign-in.
-- Add, update, search, and remove doctor records.
-- Review and approve or reject requests submitted by doctors.
-- View staff information and status.
-
-### Doctor Module
-- Add, update, search, and manage patient records.
-- Track appointments and daily patient queues.
-- Submit internal requests such as leave requests to the manager.
-
-## Technology Stack
-- **Language:** C#
-- **UI:** Windows Forms
-- **Framework:** .NET Framework 4.7
-- **Database:** Microsoft SQL Server
-- **Data access:** ADO.NET and LINQ
-- **Additional integrations:** XML and Microsoft Word reporting
-
-## Database Overview
-The documented relational database includes login, manager, doctor, patient, appointment, and request records.
-
-## How to Run
+## How to get the source
 1. Clone the repository:
    ```bash
    git clone https://github.com/ahmadyoussefabuhassan/Clinic-System.git
+   cd Clinic-System
    ```
-2. Import the database script from the `Dictionary` folder into SQL Server.
-3. Update the connection string in `Data/ConnectionSql.cs` for your local SQL Server instance.
-4. Open the solution in Visual Studio 2019 or later.
-5. Build and run the application.
+2. Extract `Patient-ClientPro.rar` with a RAR-compatible extraction tool such as 7-Zip or WinRAR.
+3. Open the extracted solution or project file in Visual Studio, if present.
+4. Follow any database setup instructions included in the extracted source. Update local connection settings before running.
 
-## Security and Screenshots
-- Test login values have been removed from this public README. Do not publish real credentials. If any previously documented password is still active, rotate it; the previous value may remain in Git history.
-- Add screenshots to this README when sanitized application images are available; no broken placeholder images are included.
+## What still needs documenting
+Once the archive is extracted and its contents are checked, add the verified .NET target framework, database schema or SQL script name, startup project, required connection-string keys, screenshots and tested build/run commands.
+
+Do not publish database passwords or test credentials in this README.
 
 ---
-Author: Ahmad Youssef Abu Hassan.
+
+Maintainer: Ahmad Youssef Abu Hassan.
