@@ -1,53 +1,50 @@
-# Patient-ClientPro — Clinic Management System
+# Patient-ClientPro 🏥
 
-![C#](https://img.shields.io/badge/C%23-Windows%20Forms-239120?style=for-the-badge&logo=csharp)
-![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver)
-![Archive](https://img.shields.io/badge/Source-Archive%20Included-0284C7?style=for-the-badge)
+**Patient-ClientPro** is a robust **Appointment Management System** designed to streamline administrative and medical operations within a clinic. Built using **C# Windows Forms (.NET Framework)** and **SQL Server**, this application facilitates communication and data management between Clinic Managers and Doctors through a secure and modern user interface.
 
-This repository currently packages the clinic-management application as a single archive, Patient-ClientPro.rar. The source project is not expanded into individual files in the repository, so some technical details must be confirmed after extracting the archive.
+## 🚀 Key Features
 
-## 📌 Table of Contents
-- [Repository Contents](#-repository-contents)
-- [Project Overview](#-project-overview)
-- [Extract and Open](#-extract-and-open)
-- [What Must Be Verified](#-what-must-be-verified)
+The system is divided into two main modules based on user roles:
 
-## 📦 Repository Contents
+### 1. Manager Module (Admin) 👨‍💼
+*   **Authentication:** Secure login for administrative access.
+*   **Doctor Management:**
+    *   **Add New Doctor:** Register new doctors with full details (Specialization, Working hours, etc.).
+    *   **Update/Delete:** Modify doctor profiles or remove them from the system.
+    *   **Search:** Advanced search functionality to find doctors easily.
+*   **Request Handling:** Review and approve/reject administrative requests sent by doctors (e.g., Leave requests, Resignations).
+*   **Reporting:** View lists of staff and their current status.
 
-| Item | Description |
-|---|---|
-| Patient-ClientPro.rar | Compressed application archive. |
-| README.md | Project documentation and extraction guide. |
+### 2. Doctor Module 👨‍⚕️
+*   **Patient Management:**
+    *   **Add New Patient:** Create profiles for new patients with medical history.
+    *   **Update/Delete:** Manage patient records securely.
+    *   **Search:** Quickly retrieve patient information.
+*   **Appointment Tracking:** View and manage daily patient queues and visit times.
+*   **Internal Requests:** Send formal requests (holidays, urgent leave) directly to the Manager via the system.
 
-## 🏥 Project Overview
+## 🛠 Technologies Used
+*   **Language:** C#
+*   **Framework:** .NET Framework 4.7 (Windows Forms)
+*   **Database:** MS SQL Server 2022
+*   **Data Access:** ADO.NET & LINQ
+*   **Other:** XML integration, MS Word reporting.
+*   **UI/UX:** Custom modern User Interface design.
 
-The previous project documentation describes a clinic-management application intended to support doctor records, patient records, appointment tracking and manager / doctor workflows. Because the application is currently stored as an archive, the source and exact functionality should be verified after extraction before relying on these details.
+## 🗄️ Database Architecture
+The system uses a relational database designed with **SQL Server**, featuring:
+*   **Role-Based Tables:** `LOGINU`, `MANAGER`, `DECTOR`, `PATIENT`.
+*   **Operational Tables:** `APPOINTMENTS`, `REQUESTS`.
+*   **Relationships:** Implements One-to-One and One-to-Many relationships to ensure data integrity (e.g., Doctors to Requests).
 
-## 🚀 Extract and Open
+## 📸 Screenshots
+*(Here you can upload screenshots of your new UI design)*
+![Login Screen](link-to-image)
+![Manager Dashboard](link-to-image)
 
-1. Clone the repository:
-   ~~~bash
-   git clone https://github.com/ahmadyoussefabuhassan/Clinic-System.git
-   cd Clinic-System
-   ~~~
-2. Extract Patient-ClientPro.rar using 7-Zip or WinRAR.
-3. Inspect the extracted folder for a solution (.sln) or project (.csproj) file.
-4. Open the solution in Visual Studio.
-5. Review any database scripts and local connection-string settings included in the archive.
-6. Build and run only after the required database and dependencies are configured.
-
-## 📝 What Must Be Verified
-
-After the archive has been extracted, complete this documentation with:
-- Exact .NET / .NET Framework target version.
-- Solution and startup project names.
-- Database name and any SQL setup script.
-- Required connection-string keys.
-- Login and role workflows, after checking the implementation.
-- Screenshots of the actual application, with test or personal data removed.
-
-Do not place database passwords or login credentials in the public README.
-
----
-
-**Maintainer:** Ahmad Youssef Abu Hassan
+> Test credentials are not published in this repository. Configure local test accounts privately.
+## ⚙️ How to Run
+1.  Clone the repository.
+2.  Import the Database script (included in the `Dictionary` folder) to your MS SQL Server.
+3.  Update the connection string in `ConnectionSql.cs` (located in the `Data` folder) to match your local server instance.
+4.  Build and run the solution via Visual Studio 2019+.
